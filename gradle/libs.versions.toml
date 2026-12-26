@@ -40,7 +40,7 @@ logback = "ch.qos.logback:logback-classic:1.5.3"
 # WebP ImageIO
 webp-imageio = "org.sejda.imageio:webp-imageio:0.1.6"
 # Metadata Extractor
-metadata-extractor = "com.drewnoakes:metadata-extractor:2.19.0"
+metadata-extractor = "com.drewnoakes:metadata-extractor:2.22.0"
 # Lucene Kuromoji
 lucene-kuromoji = "org.apache.lucene:lucene-analyzers-kuromoji:8.11.3"
 # icu4j
